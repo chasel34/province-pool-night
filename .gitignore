@@ -1,0 +1,10 @@
+dist/
+node_modules/
+*.sqlite*
+.playwright/
+__pycache__/
+.venv/
+.env
+.env.*
+.wrangler/
+.DS_Store

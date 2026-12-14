@@ -1,0 +1,12 @@
+{
+  "name": "province-pool-night",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/check.mjs && node tests/roll.mjs && node tests/pot.mjs && node tests/type.mjs && node tests/night.mjs",
+    "dev": "node dev.mjs"
+  }
+}
+
